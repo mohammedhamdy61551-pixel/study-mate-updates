@@ -1,2 +1,21 @@
-# study-mate-updates
-study mate android updates
+# Study Mate Updates
+
+تحديثات تطبيق Study Mate للأندرويد.
+
+## أحدث إصدار
+
+- الإصدار: **2.2.4**
+- رقم البناء: **224**
+- تاريخ الإصدار: **2026-12-25**
+- إصلاح حبس شاشة «جاري تحميل رفيق الدراسة»: حد أقصى 8 ثواني ثم يظهر التطبيق الأصلي.
+
+## ملفات التحديث
+
+- `version.json` — بيانات أحدث إصدار التي يقرأها التطبيق للتحقق من التحديثات.
+- رابط raw: https://raw.githubusercontent.com/mohammedhamdy61551-pixel/study-mate-updates/main/version.json
+
+## تنزيل APK
+
+ملف APK الحالي مستضاف على Google Drive، ورابط التنزيل موجود داخل `version.json` في `downloadUrl`.
+
+ثبّت التحديث فوق النسخة القديمة من غير حذف التطبيق عشان بياناتك تفضل زي ما هي.

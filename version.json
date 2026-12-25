@@ -1,0 +1,24 @@
+{
+  "app": "Study Mate",
+  "latestVersion": "2.2.4",
+  "versionName": "2.2.4",
+  "latestVersionCode": 224,
+  "buildNumber": 224,
+  "versionCode": 224,
+  "downloadUrl": "https://drive.google.com/uc?id=1qcByquoonhGy0hcy9wfk2aH5iLghO1dT&export=download",
+  "apkUrl": "https://drive.google.com/uc?id=1qcByquoonhGy0hcy9wfk2aH5iLghO1dT&export=download",
+  "appShareUrl": "https://drive.google.com/uc?id=1qcByquoonhGy0hcy9wfk2aH5iLghO1dT&export=download",
+  "releaseName": "إصلاح حبس شاشة التحميل",
+  "releaseDate": "2026-12-25",
+  "updateType": "patch",
+  "whatsNew": [
+    "شاشة «جاري تحميل رفيق الدراسة» لها حد أقصى 8 ثواني وبعدها يظهر التطبيق الأصلي، مهما حصل",
+    "إعادة تحميل الرابط الأصلي تلقائيًا مع مسح كاش الويب فقط دون حذف البيانات",
+    "التطبيق الأصلي بالأفاتارز وشات ميدو كما هو، من غير أي صفحة محلية"
+  ],
+  "notes": "2.2.4/build224 breaks the 2.2.3 freeze only so installed 2.2.3 receives this fix via auto-update. Hard 8s cap on native loading overlay (independent watchdog); unknown page revealed at 6s even if onPageFinished never fires; overlay never re-covers during a launch; placeholder retries reload original URL with HTTP-cache clear only (cookies/storage/data preserved). No local/simplified page.",
+  "fileSize": 657477,
+  "sha256": "1d2c115ea2793faa93e739381abb6822a3a6be9f606609fca2460135f041d590",
+  "minimumSupportedVersion": "2.0.1",
+  "minimumSupportedVersionCode": 201
+}
