@@ -1,25 +1,25 @@
 {
-  "app": "Study Mate",
-  "latestVersion": "2.4.0",
-  "versionName": "2.4.0",
-  "latestVersionCode": 240,
-  "buildNumber": 240,
-  "versionCode": 240,
-  "downloadUrl": "https://drive.google.com/uc?id=1qcByquoonhGy0hcy9wfk2aH5iLghO1dT&export=download",
   "apkUrl": "https://drive.google.com/uc?id=1qcByquoonhGy0hcy9wfk2aH5iLghO1dT&export=download",
+  "app": "Study Mate",
   "appShareUrl": "https://drive.google.com/uc?id=1qcByquoonhGy0hcy9wfk2aH5iLghO1dT&export=download",
-  "releaseName": "تحديث تلقائي وميدو أسرع وأنماط مؤقت جديدة",
-  "releaseDate": "2026-12-27",
-  "updateType": "minor",
-  "whatsNew": [
-    "تحديث تلقائي من Drive",
-    "ميدو وPDF أسرع وأدق",
-    "إصلاح الصوت والفويس ويوتيوب وأدوات الذكاء",
-    "أنماط مؤقت شمعة وثلج ورمل ولغة واتجاه كاملان"
-  ],
-  "notes": "2.4.0/build240: automatic Drive update detection, Mido/PDF fixes, AI tools/voice/YouTube/azkar/calculator fixes, timer themes, language/direction, compact changelog. Same package com.mohamed.studymate and same signing certificate as 2.3.0/230; installs over existing app preserving data. APK is the existing Android shell opening the published Study Mate web app (wrapper), pending independent Capacitor migration.",
+  "buildNumber": 250,
+  "downloadUrl": "https://drive.google.com/uc?id=1qcByquoonhGy0hcy9wfk2aH5iLghO1dT&export=download",
   "fileSize": 657477,
-  "sha256": "2f1d5edd1a3e6c88886bf258bfc7365fe8d33db0085d84d7af8c81bbef9197d8",
+  "latestVersion": "2.5.0",
+  "latestVersionCode": 250,
   "minimumSupportedVersion": "2.0.1",
-  "minimumSupportedVersionCode": 201
+  "minimumSupportedVersionCode": 201,
+  "notes": "2.5.0/build250: Mido store expansion - 10 visual effects (rainbow removed), 20 boys + 20 girls clothing items with graduated XP, 10 unisex accessories, character turntable preview with equipped items. Same package com.mohamed.studymate and same signing certificate as 2.4.0/240; installs over existing app preserving data. APK is the existing Android shell opening the published Study Mate web app (wrapper), pending independent Capacitor migration.",
+  "releaseDate": "2026-12-27",
+  "releaseName": "متجر ميدو أكبر: ملابس وإكسسوارات وتأثيرات وعرض الشخصية",
+  "sha256": "1cd09be1b6d09cf1eb171563aedd36a73996c65ee69ee086512190adaf64c746",
+  "updateType": "minor",
+  "versionCode": 250,
+  "versionName": "2.5.0",
+  "whatsNew": [
+    "10 تأثيرات بصرية من غير قوس ألوان",
+    "ملابس شبابي 20 وبناتي 20 بنقاط متدرجة",
+    "10 إكسسوارات للشاب والبنت",
+    "عرض الشخصية بالملابس والإكسسوارات"
+  ]
 }
