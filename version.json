@@ -1,25 +1,25 @@
 {
   "app": "Study Mate",
-  "latestVersion": "2.3.0",
-  "versionName": "2.3.0",
-  "latestVersionCode": 230,
-  "buildNumber": 230,
-  "versionCode": 230,
+  "latestVersion": "2.4.0",
+  "versionName": "2.4.0",
+  "latestVersionCode": 240,
+  "buildNumber": 240,
+  "versionCode": 240,
   "downloadUrl": "https://drive.google.com/uc?id=1qcByquoonhGy0hcy9wfk2aH5iLghO1dT&export=download",
   "apkUrl": "https://drive.google.com/uc?id=1qcByquoonhGy0hcy9wfk2aH5iLghO1dT&export=download",
   "appShareUrl": "https://drive.google.com/uc?id=1qcByquoonhGy0hcy9wfk2aH5iLghO1dT&export=download",
-  "releaseName": "هوية مستقلة لكل طالب وعزل كامل للبيانات",
-  "releaseDate": "2026-12-26",
+  "releaseName": "تحديث تلقائي وميدو أسرع وأنماط مؤقت جديدة",
+  "releaseDate": "2026-12-27",
   "updateType": "minor",
   "whatsNew": [
-    "كل تثبيت جديد له هوية مستقلة تلقائيًا من غير شاشة تسجيل دخول، وبيانات كل طالب معزولة عن غيره",
-    "الإعداد الأصلي بمراحله الثلاثة زي ما هو لأي طالب جديد",
-    "شاشة التحميل بقت بحد أقصى 3 ثواني بدل 8",
-    "التحديث يثبّت فوق النسخة الحالية من غير حذف البيانات"
+    "تحديث تلقائي من Drive",
+    "ميدو وPDF أسرع وأدق",
+    "إصلاح الصوت والفويس ويوتيوب وأدوات الذكاء",
+    "أنماط مؤقت شمعة وثلج ورمل ولغة واتجاه كاملان"
   ],
-  "notes": "2.3.0/build230: automatic independent installation identity with complete per-student data isolation (web backend), original three-stage onboarding preserved, native loading overlay hard cap reduced 8s->3s (unknown-page reveal 6s->2.5s). Same package com.mohamed.studymate and same signing certificate as 2.2.4/224; installs over existing app preserving data. Points to the existing public link.",
+  "notes": "2.4.0/build240: automatic Drive update detection, Mido/PDF fixes, AI tools/voice/YouTube/azkar/calculator fixes, timer themes, language/direction, compact changelog. Same package com.mohamed.studymate and same signing certificate as 2.3.0/230; installs over existing app preserving data. APK is the existing Android shell opening the published Study Mate web app (wrapper), pending independent Capacitor migration.",
   "fileSize": 657477,
-  "sha256": "da39602ba5e187d469a93bcbb762d4eb849f0addde5c6efb6864776f963f17eb",
+  "sha256": "2f1d5edd1a3e6c88886bf258bfc7365fe8d33db0085d84d7af8c81bbef9197d8",
   "minimumSupportedVersion": "2.0.1",
   "minimumSupportedVersionCode": 201
 }
