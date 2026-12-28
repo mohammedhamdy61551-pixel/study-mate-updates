@@ -2,22 +2,22 @@
   "apkUrl": "https://drive.google.com/uc?id=1qcByquoonhGy0hcy9wfk2aH5iLghO1dT&export=download",
   "app": "Study Mate",
   "appShareUrl": "https://drive.google.com/uc?id=1qcByquoonhGy0hcy9wfk2aH5iLghO1dT&export=download",
-  "buildNumber": 262,
+  "buildNumber": 263,
   "downloadUrl": "https://drive.google.com/uc?id=1qcByquoonhGy0hcy9wfk2aH5iLghO1dT&export=download",
-  "fileSize": 665669,
-  "latestVersion": "2.6.2",
-  "latestVersionCode": 262,
+  "fileSize": 673861,
+  "latestVersion": "2.6.3",
+  "latestVersionCode": 263,
   "minimumSupportedVersion": "2.0.1",
   "minimumSupportedVersionCode": 201,
-  "notes": "2.6.2/build262: External AI tools (Gemini/NotebookLM/Claude/translator) open directly in the device browser via a native openExternalUrl ACTION_VIEW bridge + onCreateWindow routing (window.open/target=_blank are blocked in the WebView/shell iframe, and the bridge method the web UI called did not exist in 2.6.1). Hybrid offline: connectivity watcher notifies the web layer on drop/return (queued safe writes replay, content checks in background, applied only at a safe point), offline reopen serves the last-good document immediately, UI asset cache moved to filesDir with legacy migration, no reload/clearCache loop while offline. Same package com.mohamed.studymate and same signing certificate as 2.6.1/261, installs over the old version preserving data. APK remains the existing Android shell opening the published Study Mate web app (wrapper, not Capacitor/independent); offline works after a first successful online load, first-ever open offline has no cached copy to serve. Mido full AI still depends on the Muse model (original only) until an independent provider key is connected; public link content updates after owner sync.",
+  "notes": "2.6.3/build263: Native microphone recorder bridge (Mido voice + lecture recording) bypassing iframe Permissions-Policy denial of getUserMedia when Android RECORD_AUDIO is granted; permission state/request/open-settings bridge; postMessage bridge relay for the app frame. Transcription contract fixed: native accepts web dataBase64/requestId and emits progress|done|error|cancelled with Arabic error message, errorCode, segment startSec and partialText; hard deadline <=55s for a <=60s chunk, 5s support-check timeout, unpaced feeding for short clips, one language fallback retry, real cancel. Same package com.mohamed.studymate and same signing certificate as 2.6.2/262, installs over the old version preserving data. APK remains the existing Android shell opening the published Study Mate web app (wrapper, not Capacitor/independent); web content updates after owner sync. Cloud transcription and full Mido AI still need an independent provider key + privacy approval; no student audio/chat sent to a new provider.",
   "releaseDate": "2026-12-28",
-  "releaseName": "أدوات الذكاء تفتح مباشرة + أوفلاين هجين",
-  "sha256": "9642505bda10fb0f0130652b31dd7a7b53c0240945cd790a910396b9dfb0c644",
+  "releaseName": "ميكروفون أصلي + تفريغ سريع",
+  "sha256": "dc509a197a6b728e1f7e7130cb85dd58ea631f35dab9dd984b957ab978a12bb6",
   "updateType": "minor",
-  "versionCode": 262,
-  "versionName": "2.6.2",
+  "versionCode": 263,
+  "versionName": "2.6.3",
   "whatsNew": [
-    "Gemini وNotebookLM وClaude والمترجم يفتحوا مباشرة في متصفح الجهاز",
-    "من غير نت التطبيق يفتح من آخر نسخة محفوظة، واللي محتاج نت بس هو اللي يستنى"
+    "تسجيل صوت ميدو والمحاضرات يشتغل بالميكروفون الأصلي لما الإذن ممنوح",
+    "تفريغ الملف القصير يخلص أو يفشل بوضوح في أقل من دقيقة"
   ]
 }
